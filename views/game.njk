@@ -1,0 +1,14 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+<main class="container">
+    <ul>
+        <li>
+            <h1>{{ game.title }}</h1>
+            <p>{{ game.developer }}</p>
+            <p>{{ game.release_year }}</p>
+            <p>{{ game.genre }}</p>
+        </li>
+    </ul>
+</main>
+{% endblock %}
