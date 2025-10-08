@@ -6,15 +6,15 @@ const router = express.Router()
 
 router.get("/", (req, res) => {
     res.render("index.njk", {
-        title: "Vår första dynamiska sida",
-        message: "Med Nunjucks skapar vi magi!"
+        title: "Hej och välkommen till min sida där du kan hitta filmer och spel!",
+         "Klicka på länkarna ovan för att se alla filmer eller spel."
     })
 })
 
 router.get("/about", (req, res) => {
     res.render("about.njk", {
-        title: "Om oss",
-        message: "Detta är ett skolarbete av Jens."
+        title: "Om oss - Information",
+        message: "Detta är ett skolarbete av Viktor. Här kan du hitta information om olika filmer och spel. Hoppas du hittar något du gillar!"
     })
 })
 
@@ -25,6 +25,7 @@ const {games} = JSON.parse(fs.readFileSync("./data/games.json"))
 router.get("/movies", (req, res) => {
     res.render("movies.njk", {
         title: "Alla filmer",
+        message: "Här är en lista på alla filmer i vår samling. Klicka på en film för att se mer information.",
         movies
     })
 })

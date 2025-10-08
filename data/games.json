@@ -5,35 +5,96 @@
             "title": "The Legend of Zelda: Breath of the Wild",
             "developer": "Nintendo",
             "release_year": 2017,
-            "genre": "Action-adventure"
+            "genre": "Action-adventure",
+            "price": 59.99
         },
         {
             "id": 2,
             "title": "God of War",
             "developer": "Santa Monica Studio",
             "release_year": 2018,
-            "genre": "Action-adventure"
+            "genre": "Action-adventure",
+            "price": 39.99
         },
         {
             "id": 3,
             "title": "Red Dead Redemption 2",
             "developer": "Rockstar Games",
             "release_year": 2018,
-            "genre": "Action-adventure"
+            "genre": "Action-adventure",
+            "price": 59.99
         },
         {
             "id": 4,
             "title": "hollow knight",
             "developer": "Team Cherry",
             "release_year": 2017,
-            "genre": "Metroidvania"
+            "genre": "Metroidvania",
+            "price": 14.99
         },
         {
             "id": 5,
             "title": "Cyberpunk 2077",
             "developer": "CD Projekt Red",
             "release_year": 2020,
-            "genre": "Action RPG"
+            "genre": "Action RPG",
+            "price": 49.99
+        },
+        {
+            "id": 6,
+            "title": "Elden Ring",
+            "developer": "FromSoftware",
+            "release_year": 2022,
+            "genre": "Action RPG",
+            "price": 59.99
+        },
+        {
+            "id": 7,
+            "title": "Hades",
+            "developer": "Supergiant Games",
+            "release_year": 2020,
+            "genre": "Roguelike",
+            "price": 24.99
+        },
+        {
+            "id": 8,
+            "title": "The Witcher 3: Wild Hunt",
+            "developer": "CD Projekt Red",
+            "release_year": 2015,
+            "genre": "Action RPG",
+            "price": 39.99
+        },
+        {
+            "id": 9,
+            "title": "Minecraft",
+            "developer": "Mojang Studios",
+            "release_year": 2011,
+            "genre": "Sandbox, Survival",
+            "price": 26.95
+        },
+        {
+            "id": 10,
+            "title": "Animal Crossing: New Horizons",
+            "developer": "Nintendo",
+            "release_year": 2020,
+            "genre": "Simulation",
+            "price": 59.99
+        },
+        {
+            "id": 11,
+            "title": "Dark Souls III",
+            "developer": "FromSoftware",
+            "release_year": 2016,
+            "genre": "Action RPG",
+            "price": 59.99
+        },
+        {
+            "id": 12,
+            "title": "Celeste",
+            "developer": "Maddy Makes Games",
+            "release_year": 2018,
+            "genre": "Platformer",
+            "price": 19.99
         }
     ]
 }
